@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "Matrix Normalization"
+version: "1.0"
+date-released: 2026-03-28
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+repository-code: "https://github.com/LovelaceSquare/normalize-matrix"
+url: "https://lovelacesquare.org/the-square/codes/matrix-normalization"
+license: MIT
+keywords:
+  - chemometrics
+  - matlab
+  - preprocessing
+  - normalization
+  - matrix-norm
+  - euclidean-norm
+  - l1-norm
+  - l2-norm
